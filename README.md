@@ -4,7 +4,7 @@
 
 **Computer Science Undergraduate (B.Tech CSE – 3rd Year)** · 🇮🇳 India
 
-*Building a portfolio of 12 Python projects, one commit at a time.*
+*Eager to learn new technologies*
 
 [![YouTube](https://img.shields.io/badge/YouTube-Zenxi%20Edits-red?style=flat-square&logo=youtube)](https://www.youtube.com/@zenxi.edits7)
 [![GitHub](https://img.shields.io/badge/GitHub-tanguturi--b-181717?style=flat-square&logo=github)](https://github.com/tanguturi-b)
